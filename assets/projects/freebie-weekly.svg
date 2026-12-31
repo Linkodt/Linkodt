@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="248" viewBox="0 0 600 248" fill="none" role="img" aria-labelledby="t">
+  <title id="t">freebie-weekly</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="248" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b1224"/>
+      <stop offset="1" stop-color="#0d1932"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(545 24) rotate(135) scale(240 190)">
+      <stop stop-color="#5ad9ac" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#5ad9ac" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="248" rx="20" fill="url(#bg)"/>
+  <rect width="600" height="248" rx="20" fill="url(#halo)"/>
+  <rect x=".75" y=".75" width="598.5" height="246.5" rx="19.25" stroke="#253957" stroke-width="1.5"/>
+  <text x="556" y="152" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="118" font-weight="800" fill="#5ad9ac" fill-opacity=".08">04</text>
+  <circle cx="40" cy="42" r="3.5" fill="#5ad9ac"/>
+  <text x="54" y="47" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="1.7" fill="#5ad9ac">PYTHON · WEEKLY AUTOMATION</text>
+  <text x="34" y="96" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#f3f7ff">freebie-weekly</text>
+  <text x="34" y="137" font-family="'Helvetica Neue', 'PingFang SC', Arial, sans-serif" font-size="18" fill="#cddaf2">每周一次，把本地值得去的免费与低价活动整理成清单。</text>
+  <text x="34" y="162" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#8397ba">A small weekly guide to what&#x27;s on nearby.</text>
+  <path d="M34 190H566" stroke="#22324e"/>
+  <text x="34" y="219" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="13.5" fill="#7c90b4">github.com/Linkodt/freebie-weekly</text>
+  <path d="M536 210l17-17M538 193h15v15" stroke="#5ad9ac" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
